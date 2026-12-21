@@ -116,6 +116,12 @@ After a Qidi firmware update, Fluidd is usually replaced and the patch removed: 
 
 ---
 
+## Also by the author
+
+[**PitBoard**](https://www.pitboard.greg-lft.fr/) — a desk gauge with a real needle that shows your print progress, and an Android app to follow and control your Klipper printer (Qidi Q2 included) from anywhere: camera, temperatures, alerts, files and print start. Without the gauge, [PitBoard Link](https://www.pitboard.greg-lft.fr/pitboard-link/) brings the same app to any Klipper + Moonraker printer.
+
+---
+
 ## License
 
 This project is licensed under the GNU General Public License v3.0, the same license as [Fluidd](https://github.com/fluidd-core/fluidd), which it patches. See the LICENSE file for full details.
